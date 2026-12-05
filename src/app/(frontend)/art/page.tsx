@@ -26,7 +26,7 @@ export default function Page() {
           ))}
         </div> */}
         {/* <p className="mb3">FOR SALE</p> */}
-        <div className="flex-row space-between">
+        <div className="flex-row space-between quilt-row">
           {Object.entries(quilts).filter(([, quilt]) => !("hidden" in quilt)).map(([key, quilt]) => {
             const item = (
               <div className="quiltItem">
